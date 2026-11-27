@@ -17,6 +17,10 @@ public class Customer {
         this.createdAt = createdAt;
     }
 
+    public Customer() {
+
+    }
+
     public int getCustomerId() { return customerId; }
     public void setCustomerId(int customerId) { this.customerId = customerId; }
     public String getFullName() { return fullName; }
